@@ -1,0 +1,197 @@
+.container {
+    display: grid;
+    gap: 25px;
+    justify-content: center;
+    padding: 40px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    position: relative;
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE */
+.imageBox {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.imageBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.likeBtn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    cursor: pointer;
+    font-size: 18px;
+    color: #e63946;
+    transition: 0.3s;
+}
+
+.likeBtn:hover {
+    background: #e63946;
+    color: #fff;
+}
+
+/* CONTENT */
+.content {
+    padding: 15px;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+.price {
+    font-size: 16px;
+    color: #4a00e0;
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+.cartBtn {
+    width: 100%;
+    background: linear-gradient(90deg, #4a00e0, #8e2de2);
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.cartBtn:hover {
+    background: linear-gradient(90deg, #8e2de2, #4a00e0);
+}
+
+/* Mahsulot image wrap */
+.mahsulot {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.mahsulot img {
+    width: 90%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+/* container */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* box */
+.box {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* card */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+
+
+
+
+
+/* 🔥 RESPONSIVE MEDIA QUERIES */
+@media (max-width: 992px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .title {
+        font-size: 14px;
+        text-align: left;
+        padding-left: 10px;
+    }
+
+    .price {
+        text-align: left;
+        padding-left: 10px;
+        font-size: 10px;
+    }
+
+    .cartBtn {
+        width: 100%;
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .card span {
+        font-size: 10px;
+        color: rgb(169, 169, 169);
+        text-align: left;
+        padding-left: 10px;
+    }
+
+    .card {
+        padding: 1px;
+        height: auto;
+    }
+}

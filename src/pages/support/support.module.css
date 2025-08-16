@@ -1,0 +1,253 @@
+/* ===== Container ===== */
+.container {
+    width: 700px;
+    max-width: 95%;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(145deg, #4a00e0, #8e2de2);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    color: #fff;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ===== Header ===== */
+.header {
+    text-align: center;
+    padding: 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.header h2 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+    animation: fadeDown 0.6s ease forwards;
+}
+
+.header p {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ===== Chat Box ===== */
+.chatBox {
+    flex: 1;
+    min-height: 450px;
+    padding: 25px;
+    overflow-y: auto;
+    background: rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    backdrop-filter: blur(15px);
+    border-radius: 0 0 25px 25px;
+}
+
+/* ===== Placeholder ===== */
+.placeholder {
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    margin-top: 100px;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+/* ===== Messages ===== */
+.message {
+    align-self: flex-start;
+    max-width: 70%;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 14px 22px;
+    border-radius: 25px;
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    transition: transform 0.3s, background 0.3s;
+    cursor: default;
+    animation: slideUp 0.4s ease forwards;
+}
+
+.message:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.03);
+}
+
+.text {
+    flex: 1;
+}
+
+.time {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    align-self: flex-end;
+}
+
+/* ===== Input Area ===== */
+.inputArea {
+    display: flex;
+    padding: 20px;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.1);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.inputArea input {
+    flex: 1;
+    padding: 15px 20px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    backdrop-filter: blur(5px);
+    transition: background 0.3s;
+}
+
+.inputArea input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.inputArea input:focus {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.inputArea button {
+    padding: 15px 25px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(45deg, #ff6ec7, #ff4da6);
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inputArea button:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 20px rgba(255, 110, 199, 0.6);
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Scrollbar ===== */
+.chatBox::-webkit-scrollbar {
+    width: 10px;
+}
+
+.chatBox::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 5px;
+}
+
+.message {
+    word-wrap: break-word;
+    /* uzun so‘zlarni bo‘lib yozadi */
+    white-space: pre-wrap;
+    /* yangi qatordan davom ettirishga ruxsat */
+    overflow-wrap: break-word;
+    /* eski brauzerlar uchun */
+    max-width: 70%;
+    /* maksimal kenglikni saqlash */
+}
+
+
+.message {
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.message {
+    align-self: flex-start;
+    max-width: 70%;
+    /* chat oynasini yoyib yubormaslik */
+    background: rgba(255, 255, 255, 0.2);
+    padding: 14px 22px;
+    border-radius: 25px;
+    font-size: 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    transition: transform 0.3s, background 0.3s;
+    cursor: default;
+
+    word-wrap: break-word;
+    /* uzun so‘zlarni bo‘lib yozadi */
+    white-space: pre-wrap;
+    /* yangi qatordan davom ettirishga ruxsat */
+    overflow-wrap: break-word;
+    /* eski brauzerlar uchun */
+}
+
+
+
+
+
+
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    .chatBox {
+        min-height: 300px;
+        padding: 15px;
+    }
+
+    .header h2 {
+        font-size: 1.8rem;
+    }
+
+    .inputArea input,
+    .inputArea button {
+        font-size: 0.9rem;
+        padding: 12px 18px;
+    }
+}

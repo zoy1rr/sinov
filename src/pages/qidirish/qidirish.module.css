@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1220px;
+    margin: 10px auto;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.qidirish_container {
+    padding: 15px;
+    background: linear-gradient(180deg, #f8fbff, #f1f5f9);
+    min-height: 100vh;
+    padding-bottom: 70px;
+    /* Pastki navigatsiya joyi */
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Qidiruv qutisi */
+.search_box {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 12px 15px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 15px;
+}
+
+.search_icon {
+    font-size: 18px;
+    color: #888;
+    margin-right: 10px;
+}
+
+.search_box input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 15px;
+    color: #333;
+}
+
+/* Filtr tugmalari */
+.filter_buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter_buttons button {
+    flex: 1;
+    padding: 8px 0;
+    border-radius: 10px;
+    border: none;
+    background: #e5e7eb;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.filter_buttons button:hover {
+    background: #d1d5db;
+}
+
+.filter_buttons .active {
+    background: linear-gradient(90deg, #782aff, #732dff);
+    color: white;
+}
+
+
+.results {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.product_card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product_card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.product_card img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.product_card h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.product_card p {
+    font-size: 13px;
+    color: #6b7280;
+}

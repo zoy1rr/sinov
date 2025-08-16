@@ -1,0 +1,193 @@
+/* Container */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 16px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.backBtn {
+    background: white;
+    border-radius: 50%;
+    padding: 8px 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-size: 18px;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.backBtn:hover {
+    background: #f0f0f0;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Profile Card */
+.profileCard {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+    animation: fadeIn 0.5s ease;
+}
+
+.avatarWrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.name {
+    margin-top: 12px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.status {
+    font-size: 14px;
+    color: #888;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 60px;
+}
+
+.menuItem {
+    background: white;
+    border: none;
+    padding: 14px;
+    text-align: left;
+    border-radius: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.menuItem:hover {
+    background: #f8f8f8;
+    transform: translateY(-2px);
+}
+
+.logout {
+    background: #ffeaea;
+    color: #d9534f;
+}
+
+.logout:hover {
+    background: #ffd6d6;
+}
+
+
+.fileInput {
+    display: none;
+}
+
+.avatarWrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.avatarLabel {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+.avatarLabel:hover .avatar {
+    opacity: 0.8;
+}
+
+.uploadText {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #007bff;
+    color: white;
+    font-size: 14px;
+    padding: 6px 6px;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
+
+.avatarLabel:hover .uploadText {
+    background: #0056b3;
+}
+
+
+
+
+
+
+
+
+
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .title {
+        font-size: 18px;
+    }
+
+    .profileCard {
+        padding: 16px;
+    }
+
+    .menuItem {
+        font-size: 14px;
+    }
+}
